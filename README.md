@@ -1,18 +1,25 @@
-## Getting Started
+# Assignment 1 for Data Structures @ University of Newcastle (2025)
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Application Purpose:
+The task was to create a simulated queue system for the rides at a theme park.
+This meant implementing 2 Guest types (Standard and FastPass) with an additional type for FastPass to have a Gold status giving them full priority.
 
-## Folder Structure
+The queue system needed to be able to prioritise GoldFastPass --> FastPass --> Standard in the order of processing who would get to ride first.
 
-The workspace contains two folders by default, where:
+## Technical Side:
+To accomplish this task we were required to create a custom Doubly LinkedList with conrete methods from a provided ListADT (Abstract Data Type) as well as a LinkedQueue and LinkedDeque both having been provided a QueueADT and DequeADT that required concrete methods also.
+> So we were unable to use the collections from the Java standard library.
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+Which after building my LinkedList class was able to use my methods from the LinkedList to complete the LinkedQueue and LinkedDeque.
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+The LinkedQueue would be in charge of managing the standard guest.
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+The LinkedDeque would be in charge of managing the fast pass guests.
 
-## Dependency Management
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+We built our Iterator class in the LinkedList class which was extended in our ADTs for traversal of our lists.
+
+## Program in Action:
+
+<img width="553" height="803" alt="image" src="https://github.com/user-attachments/assets/a2676851-23bc-4397-810c-24f2b6295fbd" />
+
